@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0b0f14"/>
+  <!-- V formed by two cuts, play triangle in the negative space -->
+  <path d="M96 110 L226 402 L256 332 L166 110 Z" fill="#2ee6a8"/>
+  <path d="M416 110 L286 402 L256 332 L346 110 Z" fill="#eef4f6"/>
+  <path d="M232 196 L308 244 L232 292 Z" fill="#ffd60a"/>
+</svg>
