@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- `virast ui` — local web UI (stdlib only, no new dependencies): drag &
+  drop upload, language/model/clip-count picker, live pipeline progress,
+  ranked clip cards with 9:16 preview and download, honest error display
+
 ## 0.1.0 — 2026-12-18
 
 First public release.

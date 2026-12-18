@@ -64,7 +64,19 @@ Requirements: Python 3.10+ and [FFmpeg](https://ffmpeg.org/download.html).
 
 ## 🎬 Usage
 
-One command, full pipeline — transcribe, find highlights, render clips:
+**Web UI — drag, drop, download:**
+
+```bash
+virast ui
+# 🎬 VIRAST UI running at http://127.0.0.1:8765/
+```
+
+Opens a local page in your browser: drop a long video, pick language and
+model, watch the progress, then preview and download ranked 9:16 clip
+cards. Everything stays on your machine. (`--port` / `--no-browser`
+available.)
+
+**Or one command, full pipeline** — transcribe, find highlights, render clips:
 
 ```bash
 virast auto podcast.mp4 --language fa
