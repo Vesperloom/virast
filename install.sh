@@ -18,9 +18,9 @@ fi
 
 REPO="git+https://github.com/Vesperloom/virast.git"
 if command -v pipx >/dev/null 2>&1; then
-  pipx install --force "virast[transcribe] @ $REPO"
+  pipx install --force --pip-args="--timeout 120 --retries 10" "virast[transcribe] @ $REPO"
 else
-  python3 -m pip install --user --upgrade "virast[transcribe] @ $REPO"
+  python3 -m pip install --timeout 120 --retries 10 --user --upgrade "virast[transcribe] @ $REPO"
 fi
 
 echo "✅ Done. Try it:"
